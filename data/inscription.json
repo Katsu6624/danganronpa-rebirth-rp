@@ -1,4 +1,21 @@
 {
-  "seasons": [],
-  "updatedAt": "2026-12-04T00:26:46.376Z"
+  "seasons": [
+    {
+      "id": "smx891mz6",
+      "open": true,
+      "title": "Saison 61 - Néo World Program",
+      "seasonType": "Classique",
+      "slots": "16",
+      "maxChapters": "5",
+      "minCharacters": "5",
+      "bannedCharacters": "Junko Enoshima, Ryoko Otonashi, Yasuke, Chihiro Fujisaki, Miaya",
+      "tone": "Ce sera une saison un peu plus chill, mais j'attends quand mm du Serious RP lors des motivations.",
+      "planning": "1️⃣ Vendredi 11 Décembre\n18h (environ)—> 20h\n20h—> 21h Pause RP !\n21h —> 23-Minuit ou plus\n\n\n2️⃣   Samedi 12 Décembre\n18h —> 20h\n20h—> 21h Pause RP !\n21h —> 23-Minuit ou plus\n\n\n3️⃣   Dimanche 13 Décembre\n18h —> 20h\n20h—> 21h Pause RP !\n21h —> 23-Minuit ou plus\n\n4️⃣   Lundi 14 Décembre\n18h —> 20h\n20h—> 21h Pause RP !\n21h —> 23-Minuit Max\n\n\n5️⃣  Mardi 15 Décembre \n18h —> 20h\n20h—> 21h Pause RP !\n21h —> 23-Minuit ou +",
+      "customQuestions": [],
+      "openedBy": "841788271218130996",
+      "imageUrl": "",
+      "registrations": []
+    }
+  ],
+  "updatedAt": "2026-12-04T00:32:29.586Z"
 }
