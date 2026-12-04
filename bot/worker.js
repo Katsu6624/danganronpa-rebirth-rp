@@ -831,6 +831,14 @@ async function handleModalSubmit(env, interaction, ctx) {
   return reply('Formulaire inconnu.');
 }
 
+// Personnages qu'une récompense peut offrir : tous ceux qu'il ne possède pas, plus (pour un VIP) ceux
+// qu'il n'a que grâce à son abonnement. En choisir un le rend acquis définitivement.
+function aChoisir(player, characters) {
+  const possedes = new Set(player.owned || []);
+  const temporaires = new Set(player.vip ? player.vipGrantedIds || [] : []);
+  return new Set(characters.map((c) => c.id).filter((id) => !possedes.has(id) || temporaires.has(id)));
+}
+
 async function handleRecompenseAsync(env, interaction) {
   if (!isStaffOrMonokuma(env, interaction)) {
     return "Tu n'as pas la permission d'utiliser cette commande.";
@@ -849,7 +857,7 @@ async function handleRecompenseAsync(env, interaction) {
   }
 
   const characters = await getCharacters(env);
-  const lockedIds = new Set(player.locked || []);
+  const lockedIds = aChoisir(player, characters);
   const lockedByFaction = {};
   characters.forEach((c) => {
     if (lockedIds.has(c.id)) {
@@ -894,7 +902,7 @@ async function handleRecompenseFactionSelect(env, interaction) {
   if (!player) return reply('Erreur : joueur introuvable.');
 
   const characters = await getCharacters(env);
-  const lockedIds = new Set(player.locked || []);
+  const lockedIds = aChoisir(player, characters);
   const options = characters
     .filter((c) => c.faction === faction && lockedIds.has(c.id))
     .slice(0, 25)
