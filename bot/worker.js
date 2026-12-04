@@ -252,7 +252,7 @@ function handleHelp() {
     '`/inscription image url:<lien> [saison]` : ajoute une image à la page Inscription (saison à préciser si plusieurs sont ouvertes).',
     '`/inscription fermer [saison]` : ferme des inscriptions (saison à préciser si plusieurs sont ouvertes). Plusieurs inscriptions peuvent être ouvertes en même temps.',
     '`/inscription saison-finie saison:<saison>` : ferme les inscriptions si besoin, supprime l\'onglet de la saison dans le Google Sheet et retire les accès donnés pour cette saison.',
-    '`/recompense perso joueur:@X` : envoie un MP au joueur pour qu\'il choisisse lui-même un personnage à débloquer.',
+    '`/recompense perso joueur:@X` : envoie un MP au joueur pour qu\'il choisisse lui-même un personnage à débloquer (Professeurs de l\'Académie).',
   ];
   return reply(lines.join('\n'));
 }
@@ -591,6 +591,15 @@ function isStaffOrMonokuma(env, interaction) {
   return hasManageGuild || hasMonokumaRole;
 }
 
+// /recompense est réservée au staff (permission "Gérer le serveur" ou rôle Professeur de l'Académie) :
+// le Monokuma d'une saison ne donne jamais lui-même les récompenses.
+function isStaffRecompense(env, interaction) {
+  const perms = BigInt(interaction.member.permissions || '0');
+  const hasManageGuild = (perms & MANAGE_GUILD_BIT) === MANAGE_GUILD_BIT;
+  const profRoleId = env.DISCORD_ROLE_PROF || '1497598958237646848';
+  return hasManageGuild || (interaction.member.roles || []).includes(profRoleId);
+}
+
 // data/inscription.json contient désormais { seasons: [ ...saisons ouvertes ] } pour pouvoir ouvrir
 // plusieurs inscriptions en même temps. L'ancien format (une seule saison à plat) est converti à la volée.
 function toMultiSeason(data) {
@@ -840,8 +849,8 @@ function aChoisir(player, characters) {
 }
 
 async function handleRecompenseAsync(env, interaction) {
-  if (!isStaffOrMonokuma(env, interaction)) {
-    return "Tu n'as pas la permission d'utiliser cette commande.";
+  if (!isStaffRecompense(env, interaction)) {
+    return "Cette commande est réservée au staff (Professeur de l'Académie).";
   }
 
   const sub = interaction.data.options?.[0];

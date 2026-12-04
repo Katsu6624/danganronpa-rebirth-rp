@@ -28,7 +28,9 @@ GitHub, ce qui republie le site automatiquement.
 - `/inscription saison-finie saison:<saison>` : termine une saison : ferme les inscriptions si elles sont encore ouvertes, supprime l'onglet de la saison dans le Google Sheet et retire l'accès donné (via le champ Gmail de `/inscription ouvrir`) pour cette saison, sauf aux personnes encore concernées par une autre saison ⚠️ staff ou Monokuma
 - `/recompense perso joueur:@X` : envoie un MP au joueur avec un menu déroulant pour qu'il
   choisisse lui-même le personnage qu'il veut débloquer parmi ceux qu'il n'a pas encore
-  (d'abord une collection, puis un personnage dans cette collection) ⚠️ staff ou Monokuma
+  (d'abord une collection, puis un personnage dans cette collection) ⚠️ staff uniquement : "Gérer
+  le serveur" ou rôle **Professeur de l'Académie** (`DISCORD_ROLE_PROF`). Le rôle Monokuma ne
+  suffit pas : un Monokuma ne donne jamais lui-même les récompenses.
 
 Pour les deux paliers `/vip`, les personnages attribués individuellement via `/debloquer`
 restent acquis même après le retrait du rôle.

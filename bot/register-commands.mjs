@@ -197,7 +197,7 @@ const commands = [
     name: 'recompense',
     description: 'Offrir une récompense à un joueur',
     // Pas de default_member_permissions : visible par tout le monde, mais le Worker
-    // vérifie lui-même (permission "Gérer le serveur" OU rôle Monokuma) avant d'agir.
+    // vérifie lui-même (permission "Gérer le serveur" OU rôle Professeur de l'Académie).
     dm_permission: false,
     options: [
       {
