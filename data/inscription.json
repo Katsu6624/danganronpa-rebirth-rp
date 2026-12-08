@@ -37,7 +37,25 @@
         "739809524860452925",
         "1449689780072878277"
       ]
+    },
+    {
+      "id": "smxe3qnly",
+      "open": true,
+      "title": "Danganronpa - Despair Report",
+      "seasonType": "Classique",
+      "slots": "16",
+      "maxChapters": "5",
+      "minCharacters": "3",
+      "bannedCharacters": "Hajime Hinata, Junko Enoshima, Ryoko Otonashi",
+      "tone": "RP psychologique, mystérieux et dramatique, avec une forte dimension philosophique.",
+      "planning": "ATTENTION LISEZ ATTENTIVEMENT\n\nDe base je voulais faire une saison de 4 chapitres uniquement.\nLe 27, 28, 29 et 30. \nMais je sais que pour certains, c'est mieux 5 chapitres.\nOr, on ne peut pas jouer ni le 25, ni le 26 ni le  31.\nDonc je ferai un sondage avec les participants pour savoir s'ils sont dispo et ont envie de jouer le chap 1 avant les fêtes de Noël. Le jour exact est inconnu, mais le 20 / 21 / 22 / 23 serait le mieux. Donc si vous vous inscrivez, c'est mieux si vous prévoyez aussi d'être dispo la semaine avant Noël pour un seul jour et celle juste après.  Après le sondage, on saura si la saison aura 4 ou 5 chapitres.\n\nPS : L'avantage de faire un chap 1 avant Noël, si vous le perdez on peut reset la saison dès le 27 :D\n\nLes horaires sont les mêmes que d'habitude.\n18h -> 20h free time.\n20h -> 21h pause RP.\n21h -> 00h+ killing game.",
+      "customQuestions": [
+        "Dans ma saison, après avoir sélectionné les prioritaires, je priorise ceux qui savent qui veulent tuer et à un chapitre précis, veux-tu tuer pendant la saison, si oui quel chapitre ?"
+      ],
+      "openedBy": "388041172574011404",
+      "imageUrl": "",
+      "registrations": []
     }
   ],
-  "updatedAt": "2026-12-04T00:32:29.586Z"
+  "updatedAt": "2026-12-08T02:50:36.166Z"
 }
