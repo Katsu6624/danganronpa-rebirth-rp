@@ -1,46 +1,4 @@
 {
-  "seasons": [
-    {
-      "id": "smxe3qnly",
-      "open": true,
-      "title": "Danganronpa - Despair Report",
-      "seasonType": "Classique",
-      "slots": "16",
-      "maxChapters": "5",
-      "minCharacters": "3",
-      "bannedCharacters": "Hajime Hinata, Junko Enoshima, Ryoko Otonashi",
-      "tone": "RP psychologique, mystérieux et dramatique, avec une forte dimension philosophique.",
-      "planning": "ATTENTION LISEZ ATTENTIVEMENT\n\nDe base je voulais faire une saison de 4 chapitres uniquement.\nLe 27, 28, 29 et 30. \nMais je sais que pour certains, c'est mieux 5 chapitres.\nOr, on ne peut pas jouer ni le 25, ni le 26 ni le  31.\nDonc je ferai un sondage avec les participants pour savoir s'ils sont dispo et ont envie de jouer le chap 1 avant les fêtes de Noël. Le jour exact est inconnu, mais le 20 / 21 / 22 / 23 serait le mieux. Donc si vous vous inscrivez, c'est mieux si vous prévoyez aussi d'être dispo la semaine avant Noël pour un seul jour et celle juste après.  Après le sondage, on saura si la saison aura 4 ou 5 chapitres.\n\nPS : L'avantage de faire un chap 1 avant Noël, si vous le perdez on peut reset la saison dès le 27 :D\n\nLes horaires sont les mêmes que d'habitude.\n18h -> 20h free time.\n20h -> 21h pause RP.\n21h -> 00h+ killing game.",
-      "customQuestions": [
-        "Dans ma saison, après avoir sélectionné les prioritaires, je priorise ceux qui savent qui veulent tuer et à un chapitre précis, veux-tu tuer pendant la saison, si oui quel chapitre ?"
-      ],
-      "openedBy": "388041172574011404",
-      "imageUrl": "https://discord.com/channels/@me/1537526300720238592/1579691847188611134",
-      "registrations": [
-        "1032961345043308604",
-        "1038945379116384257",
-        "449619161870630924",
-        "852931187818889277",
-        "256084420337860608",
-        "395599939239018497",
-        "517057473090420746",
-        "688805556240253061",
-        "397163395666935808",
-        "906974434684993607",
-        "308224402234015745",
-        "1449689780072878277",
-        "320913460474937344",
-        "223873667694723072",
-        "384034679919214592",
-        "689519434162897084",
-        "1402381931500408884",
-        "1039603660826619975",
-        "567367262760337439",
-        "546647295144230912",
-        "597812341928624148",
-        "185048867786457088"
-      ]
-    }
-  ],
-  "updatedAt": "2026-12-08T21:37:58.436Z"
+  "seasons": [],
+  "updatedAt": "2026-12-12T20:11:49.699Z"
 }
