@@ -1,4 +1,21 @@
 {
-  "seasons": [],
-  "updatedAt": "2026-12-12T20:11:49.699Z"
+  "seasons": [
+    {
+      "id": "smydnrgh7",
+      "open": true,
+      "title": "Friendless Game",
+      "seasonType": "Classique",
+      "slots": "16",
+      "maxChapters": "5",
+      "minCharacters": "5",
+      "bannedCharacters": "Aucun pour l'instant, évitez les personnages trop jeunes tel que les Guerriers de l'espoir ou trop vieux ( Les adultes )",
+      "tone": "Fun pour les débuts et plus sérieux a partir de l'annonce de motivation",
+      "planning": "Du 22 Janvier au 26 Janvier de 18h à 00h \nAvec une pause de 20h à 21h",
+      "customQuestions": [],
+      "openedBy": "519163905369702402",
+      "imageUrl": "",
+      "registrations": []
+    }
+  ],
+  "updatedAt": "2027-01-02T00:03:02.059Z"
 }
